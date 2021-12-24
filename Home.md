@@ -6,5 +6,5 @@ Virtual Olympiad (VO) is a platform to host multiplayer competition math contest
 
 [**→ Check out the Virtual Olympiad website**](https://virtual-olympiad.1egend.repl.co)
 
-## Learn more on how to use VO with the Wiki
-[**→ Check out the VO guide**](HELP.md)
+## Learn more on how to use VO with the Guide
+[**→ Check out the VO guide**](https://github.com/polarr/virtual-olympiad/wiki/Guide)

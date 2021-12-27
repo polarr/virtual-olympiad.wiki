@@ -1,9 +1,5 @@
 # FAQ
 
-## Why?
-
-Thought of this cool idea and made it.
-
 ## How?
 
 Frontend made using React and backend with Node.js. Uses websockets to handle the multiplayer aspect and the problems are scraped from AoPS.
